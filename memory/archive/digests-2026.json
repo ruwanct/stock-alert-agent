@@ -387,7 +387,7 @@
       "energy Iran blockade",
       "healthcare regulatory crackdown"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-11-20T02:29:25+00:00",
@@ -400,7 +400,7 @@
       "SELL discipline wins",
       "energy lone holdout"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-11-21T02:40:31+00:00",
@@ -413,7 +413,7 @@
       "NVDA SEC probe",
       "SELL bias dominance"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-11-24T05:25:29+00:00",
@@ -426,7 +426,7 @@
       "energy rotation-out",
       "risk-on rally"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-11-25T04:27:06+00:00",
@@ -439,7 +439,7 @@
       "EU tech rotation",
       "risk-off discipline"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-11-26T03:41:54+00:00",
@@ -464,6 +464,71 @@
       "safe-haven rotation",
       "SELL discipline",
       "Mideast escalation"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-11-28T03:25:54+00:00",
+    "session": "🌅 PRE-MARKET",
+    "summary": "Markets posted their best week since 2022, with the Dow surging ~600 points on Black Friday thin volume as semiconductors led a broad risk-on rally — MU (+7.6%), QCOM (+6.3%), and INTC (+5.4%) surged on a tight 2027 memory supply narrative driven by MU's CEO confirming shortages into 2028 with $32B in take-or-pay commitments. Open BUY signals on LMT (+3.3%), META (+3.1%), and AAPL (+1.3%) continued to perform, while SELL positions on NVDA and MU faced pressure from the day's broad strength. Thin holiday volume warrants caution against chasing semiconductor bounces without multi-source fundamental confirmation of a durable trend reversal.",
+    "themes": [
+      "broad risk-on rally",
+      "memory shortage squeeze",
+      "semiconductor short-covering",
+      "defense premium",
+      "AI capex conviction"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-01T10:05:01+00:00",
+    "session": "🔔 MARKET OPEN",
+    "summary": "The Anthropic IPO reignited a broad AI infrastructure rotation, sending Nasdaq sharply higher with top gainers NET (+11.8%), GOOGL (+7.4%), and MU (+6.7%) leading on cloud, AI benchmark, and chip demand catalysts. Defense names like LMT remain bid on sustained Mideast escalation and a fresh UAE $800M BrahMos missile deal, while NVDA faces compounding regulatory headwinds as Jensen Huang testifies before Congress on alleged spy ties. With a poor BUY hit rate of 19% and avg return of -2.2%, discipline is paramount — SELL signals on NVDA and PLTR remain the most consistent edge this cycle.",
+    "themes": [
+      "AI infrastructure rotation",
+      "Anthropic IPO catalyst",
+      "semiconductor recovery",
+      "defense geopolitical premium",
+      "NVDA regulatory risk"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-02T16:56:29+00:00",
+    "session": "🌙 AFTER-HOURS",
+    "summary": "A sharp defensive rotation dominated the tape as the Nasdaq sold off on news that federal prosecutors subpoenaed Nvidia over China export controls and Jensen Huang faced congressional testimony, dragging semis (NVDA -3.3%, INTC -4%) and mega-cap tech lower while the Dow gained 400 points. Healthcare (LLY, UNH), energy, and defense (LMT, RTX) led gainers, reinforcing a durable multi-day rotation theme. Signal discipline remains critical with a 19% BUY hit rate; the NVDA SELL is the cycle's most consistent edge, while the open PLTR SELL at -8.6% is a live risk requiring close monitoring.",
+    "themes": [
+      "defensive rotation",
+      "NVDA China probe",
+      "semi/AI selloff",
+      "Nasdaq vs Dow split",
+      "defense/healthcare rally"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-03T21:05:39+00:00",
+    "session": "🌙 AFTER-HOURS",
+    "summary": "A Cloudflare CEO quantum encryption warning triggered a historic crypto crash (BTC -$10K overnight), hammering crypto-adjacent names like MSTR (-15%) and COIN (-10%) while paradoxically catapulting cybersecurity stocks like NET (+13%) as both the fear trigger and solution. The AI/semi complex remains in a sustained multi-week downtrend, with NVDA under a triple regulatory siege (Senate hearing, federal subpoena, SEC probe) making SELL the cycle's most consistent edge. Defense held firm for an 8th consecutive day on fresh Houthi geopolitical catalysts, while C3.ai cratered -34% on a full guidance withdrawal and business model rupture.",
+    "themes": [
+      "quantum encryption panic",
+      "crypto freefall",
+      "cyber infra surge",
+      "NVDA regulatory siege",
+      "defense bid day 8"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-04T10:44:32+00:00",
+    "session": "🔔 MARKET OPEN",
+    "summary": "Risk-off accelerated as a triple threat hit the AI complex — OpenAI revenue miss, C3.ai full guidance withdrawal, and Nvidia's simultaneous Senate/DOJ/SEC regulatory siege dragged semis and mega-cap tech broadly lower. Crypto-adjacent names (MSTR -15%, COIN -10%) cratered after a Cloudflare quantum encryption warning sent BTC down $10K, while paradoxically NET surged +13% as the quantum-safe cybersecurity solution. Defense (LMT, 8-day rally) and cybersecurity remained the only consistent winning sectors in this sustained risk-off rotation heading into Friday's jobs report.",
+    "themes": [
+      "AI demand fears",
+      "quantum crypto crash",
+      "NVDA regulatory siege",
+      "defense/cyber rally",
+      "risk-off rotation"
     ],
     "compressed": false
   }
