@@ -452,7 +452,7 @@
       "NVDA governance risk",
       "risk-off pre-holiday"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-11-27T03:42:41+00:00",
@@ -465,7 +465,7 @@
       "SELL discipline",
       "Mideast escalation"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-11-28T03:25:54+00:00",
@@ -478,7 +478,7 @@
       "defense premium",
       "AI capex conviction"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-12-01T10:05:01+00:00",
@@ -491,7 +491,7 @@
       "defense geopolitical premium",
       "NVDA regulatory risk"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-12-02T16:56:29+00:00",
@@ -504,7 +504,7 @@
       "Nasdaq vs Dow split",
       "defense/healthcare rally"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-12-03T21:05:39+00:00",
@@ -529,6 +529,71 @@
       "NVDA regulatory siege",
       "defense/cyber rally",
       "risk-off rotation"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-05T02:58:58+00:00",
+    "session": "🌅 PRE-MARKET",
+    "summary": "A broad risk-off selloff was led by NVDA's delayed SEC 10-Q filing over a CEO governance scandal, compounded by an OpenAI revenue miss and soft jobs data, sending semis (NVDA -7.8%, AMD -8.0%), AI/cloud (ORCL -9.4%), and crypto-adjacent names (MARA -12.8%, MSTR -9.2%) sharply lower. Defense (LMT +1.4%, 9th+ consecutive up day) and healthcare (JNJ +1.5%) remained the only durable longs amid sustained multi-week rotation out of growth. Active signals: SELL NVDA and MSTR in strong profit, BUY LMT and JNJ extended, AVGO downgraded to WATCH ahead of earnings with a fresh fundamental crack from the OpenAI revenue miss.",
+    "themes": [
+      "risk-off rotation",
+      "NVDA governance crisis",
+      "defense rally",
+      "crypto selloff",
+      "AI demand fears"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-08T07:13:12+00:00",
+    "session": "🌅 PRE-MARKET",
+    "summary": "Broad risk-off session with semiconductors and AI names leading declines, driven by a triple headwind of regulatory pressure, NVDA governance crisis (10-Q filing delay, DOJ/SEC probes), and Bloomberg capex cuts; TSLA cratered 10.4% on collapsed SpaceX merger talks. META (+3.98%) and COIN (+7.92%) were the standout bright spots, with META's open BUY now +6.7% as a confirmed safe-haven rotation play and COIN bouncing on stabilizing BTC quantum fears backed by BlackRock/Fidelity. SELL discipline remains the only proven edge this cycle (20% BUY hit rate), with NVDA SELL at +14.3% profit and MSTR SELL at +8.3% but flagged for early exit as crypto sentiment inflects.",
+    "themes": [
+      "semi selloff",
+      "NVDA governance crisis",
+      "AI confidence collapse",
+      "crypto stabilization",
+      "SELL-side edge"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-09T05:59:22+00:00",
+    "session": "🌅 PRE-MARKET",
+    "summary": "SNOW's blowout earnings beat triggered a broad cloud/software sympathy rally, lifting DDOG (+8.15%) and MSFT (+3.99%) while Mizuho named SNOW its top large-cap software pick, cementing the move as fundamentally driven. AI and semiconductor names lagged, with NVDA down on a green day amid its ongoing regulatory triple siege (DOJ/SEC/Senate) and Asia tech weakness ahead of tomorrow's Fed decision. Sell discipline remains the cycle's sharpest edge with a 24% BUY hit rate and avg return of -1.7%, while open SELL positions on NVDA and MSTR continue to perform.",
+    "themes": [
+      "SNOW earnings catalyst",
+      "cloud software rally",
+      "NVDA regulatory siege",
+      "pre-Fed positioning",
+      "sell discipline edge"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-10T09:52:09+00:00",
+    "session": "🔔 MARKET OPEN",
+    "summary": "Today's tape was sharply bifurcated: crypto miners (MARA +16.6%, MSTR +8.85%) and semis (MU +11.1% on blowout earnings) surged, while hawkish Fed signals penciling in two more 2027 hikes crushed high-multiple cloud and mega-cap tech names like NET (-7%) and MSFT (-4%). Defense held its multi-week bid (RTX +1%) on fresh catalysts from US Congress military spending approval and China's Zhuhai air show. SELL signals continue to outperform BUYs (40% vs 25% hit rate), with MSFT's failed BUY flipped to SELL and NVDA's active SELL back in the money.",
+    "themes": [
+      "crypto rebound",
+      "hawkish Fed pivot",
+      "semi earnings surge",
+      "defense rally",
+      "cloud multiple compression"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-11T11:00:38+00:00",
+    "session": "🔔 MARKET OPEN",
+    "summary": "A hawkish Fed (3.7% CPI, 2 more 2027 hikes signaled) triggered a broad risk-off rout, crushing semis, AI, and crypto-adjacent names — INTC -7.4%, MARA -8.0%, and MSTR -8.2% — while AVGO was the sole gainer on blowout AI infra fundamentals (+97% revenue, analyst upgrade). Both high-conviction SELL signals remain deep in the money (NVDA +4.0%, MSTR +8.2%), while BUY discipline is under pressure with a 24% hit rate and multiple open losers (SNOW -6.3%, MU -4.0%, AAPL -2.3%). Defense (RTX) and low-capex AI (META) are the only viable long themes in this hawkish macro regime.",
+    "themes": [
+      "hawkish Fed risk-off",
+      "semi/AI selloff",
+      "crypto collapse",
+      "SELL signal edge",
+      "defense/low-capex longs"
     ],
     "compressed": false
   }

@@ -25,6 +25,10 @@
   },
   {
     "week": "2026-W48",
-    "summary": "**Weekly Summary:** AI/semiconductor sentiment whipsawed dramatically — NVDA's governance-driven short-squeeze sparked a monster rally (+31.5%), lifting MU and INTC and triggering new BUY signals, only for the complex to sharply reverse mid-week (MU -11%, AMD -8.9%) on downgrades, inflation caution, and memory mix concerns. Capital rotated aggressively from energy (XOM, CVX cut on 3-month oil lows) into defensives (LMT, JNJ) and EU tech (SAP) as geopolitical and macro risk-off pressures resurged. The BUY book suffered a 21% hit rate on longs, with the key lesson being tighter loss discipline and patience for confirmed bases before re-entry into volatile semi/AI names."
+    "summary": "AI/semiconductor names were the week's dominant story, with NVDA surging +31.5% on a short squeeze before reversing -21% from highs, while MU, AMD, and ORCL faced downgrades and credit stress, though a Black Friday risk-on rally saw MU (+7.6%) and peers bounce on MU's CEO confirming tight memory supply into 2028 with $32B in take-or-pay commitments. Capital rotated into defensives and low-capex mega-caps — LMT, META, AAPL, and SAP outperformed — supported by Mideast escalation catalysts and safe-haven demand during the broader Nasdaq correction. With BUY hit rates at only 21-23%, SELL discipline was the week's key edge (NVDA and MU shorts in the money), and the core lesson is tighter loss discipline and waiting for confirmed bases before re-entering volatile AI/semi names despite thin-volume bounces."
+  },
+  {
+    "week": "2026-W49",
+    "summary": "**Weekly Summary:** AI infrastructure euphoria from the Anthropic IPO lifted cloud and chip names early (NET +11.8%, GOOGL +7.4%, MU +6.7%), but sentiment quickly reversed as federal prosecutors subpoenaed Nvidia over China export controls, dragging semis (NVDA -3.3%, INTC -4%) and triggering a broad Nasdaq selloff while the Dow gained 400 points on defensive rotation into healthcare, energy, and defense (LMT, RTX). The dominant cross-week themes are the NVDA regulatory overhang, a durable AI-to-defensives rotation, and elevated defense names on Mideast escalation. With a weak 19% BUY hit rate and -2.2% avg return, the NVDA SELL remains the cycle's strongest edge, while the open PLTR SELL at -8.6% is the key live risk to monitor."
   }
 ]
