@@ -58,9 +58,9 @@
   },
   "AI": {
     "signal_history": [],
-    "mention_count": 8,
-    "last_mentioned": "2026-12-09",
-    "last_note": "C3.ai still in freefall post full guidance withdrawal last week; no recovery catalyst, sector confidence broken"
+    "mention_count": 9,
+    "last_mentioned": "2026-12-15",
+    "last_note": "C3.ai full guidance withdrawal from prior alert continues to weigh; sustained institutional exit from speculative AI names"
   },
   "AMD": {
     "signal_history": [
@@ -100,17 +100,12 @@
         "price": 534.06
       }
     ],
-    "mention_count": 11,
-    "last_mentioned": "2026-11-25",
-    "last_note": "Semis give back Monday gains; Hunterbrook China-link overhang persists, no new positive catalyst"
+    "mention_count": 13,
+    "last_mentioned": "2026-12-18",
+    "last_note": "AI chip sympathy rally on Anthropic/Nvidia news; semis broadly repriced on demand confirmation across CNBC and CNN"
   },
   "AMZN": {
     "signal_history": [
-      {
-        "date": "2026-11-05",
-        "action": "BUY",
-        "price": 266.03
-      },
       {
         "date": "2026-11-06",
         "action": "BUY",
@@ -155,39 +150,19 @@
         "date": "2026-12-03",
         "action": "WATCH",
         "price": null
+      },
+      {
+        "date": "2026-12-18",
+        "action": "BUY",
+        "price": 259.43
       }
     ],
-    "mention_count": 20,
-    "last_mentioned": "2026-12-03",
-    "last_note": "Open BUY from $258.74 is flat at +0.0%. 120 Blue Origin launches for Kuiper (Finnhub/Yahoo) is a positive catalyst but stock -1.41% today. Waiting for stabilization above $258 before reaffirming. Thes"
+    "mention_count": 21,
+    "last_mentioned": "2026-12-18",
+    "last_note": "Open BUY from $258.74 reaffirmed — Goldman Sachs Eric Sheridan calls AMZN enterprise AI and custom chip mix underappreciated; JP Morgan top 3 internet pick for 2027. NYC delivery bill is minor vs AWS "
   },
   "AVGO": {
     "signal_history": [
-      {
-        "date": "2026-11-17",
-        "action": "SELL",
-        "price": 333.4
-      },
-      {
-        "date": "2026-11-18",
-        "action": "BUY",
-        "price": 341.6
-      },
-      {
-        "date": "2026-11-19",
-        "action": "BUY",
-        "price": 354.05
-      },
-      {
-        "date": "2026-11-20",
-        "action": "BUY",
-        "price": 346.65
-      },
-      {
-        "date": "2026-12-01",
-        "action": "BUY",
-        "price": 324.3
-      },
       {
         "date": "2026-12-02",
         "action": "BUY",
@@ -212,11 +187,36 @@
         "date": "2026-12-11",
         "action": "BUY",
         "price": 322.66
+      },
+      {
+        "date": "2026-12-12",
+        "action": "BUY",
+        "price": 350.8
+      },
+      {
+        "date": "2026-12-15",
+        "action": "BUY",
+        "price": 352.73
+      },
+      {
+        "date": "2026-12-16",
+        "action": "BUY",
+        "price": 349.95
+      },
+      {
+        "date": "2026-12-17",
+        "action": "BUY",
+        "price": 360.68
+      },
+      {
+        "date": "2026-12-18",
+        "action": "BUY",
+        "price": 389.05
       }
     ],
-    "mention_count": 16,
-    "last_mentioned": "2026-12-11",
-    "last_note": "Only gainer in 30-stock universe today. Gil Luria (Finnhub/Yahoo): Broadcom revenue +97%, guides to doubling again, preferred over NVDA. Prior BUY from $324.30 is -0.44% — nearly recovered. Cleanest A"
+    "mention_count": 21,
+    "last_mentioned": "2026-12-18",
+    "last_note": "Open BUY from $322.66 now +20.6% — reaffirmed x4. Anthropic chip demand confirms AI infra supercycle. Blowout +97% AI revenue, SpaceX partnership, 5 hyperscaler customers. Multi-source: CNBC, Finnhub/"
   },
   "BA": {
     "signal_history": [
@@ -246,11 +246,31 @@
         "date": "2026-11-11",
         "action": "WATCH",
         "price": null
+      },
+      {
+        "date": "2026-12-15",
+        "action": "SELL",
+        "price": 90.74
+      },
+      {
+        "date": "2026-12-16",
+        "action": "SELL",
+        "price": 90.3
+      },
+      {
+        "date": "2026-12-17",
+        "action": "SELL",
+        "price": 86.57
+      },
+      {
+        "date": "2026-12-18",
+        "action": "SELL",
+        "price": 92.87
       }
     ],
-    "mention_count": 10,
-    "last_mentioned": "2026-12-08",
-    "last_note": "BTC quantum fears stabilizing; BlackRock/Fidelity backing fix; Tempo stablecoin alliance with Coinbase lifts sector"
+    "mention_count": 14,
+    "last_mentioned": "2026-12-18",
+    "last_note": "Open SELL from $90.74 now -2.4% on the day — risk-on bounce lifted crypto-adjacent. Structural short thesis intact: hawkish Fed (3.7% CPI, 2 more hikes), BTC capped, no new positive catalyst. Prior SE"
   },
   "COST": {
     "signal_history": [
@@ -340,9 +360,9 @@
         "price": null
       }
     ],
-    "mention_count": 10,
-    "last_mentioned": "2026-12-09",
-    "last_note": "Sympathy rally off SNOW earnings beat; Mizuho names cloud software top pick — broad sector lift, not DDOG-specific"
+    "mention_count": 11,
+    "last_mentioned": "2026-12-16",
+    "last_note": "Cloud/AI infra sympathy rally with NET and ORCL; benefiting from same AI infra demand narrative"
   },
   "GOOGL": {
     "signal_history": [
@@ -411,9 +431,9 @@
         "price": null
       }
     ],
-    "mention_count": 6,
-    "last_mentioned": "2026-12-08",
-    "last_note": "Open BUY from $268.29 is essentially flat (-0.1%). Prior JNJ BUY from $276.46 closed -2.0% loss. Healthcare defensive thesis intact but two consecutive flat-to-loss outcomes demand patience. No new ca"
+    "mention_count": 7,
+    "last_mentioned": "2026-12-18",
+    "last_note": "Defensives lag hard as capital rotates aggressively into risk-on semis and AI names on broad market rebound"
   },
   "JPM": {
     "signal_history": [],
@@ -498,15 +518,15 @@
         "price": 627.11
       }
     ],
-    "mention_count": 26,
-    "last_mentioned": "2026-12-05",
-    "last_note": "Open BUY from $610.65 (Tue) now +2.7% and extending. US F-16 down near Iran and Houthi ballistic missile intercepted over Riyadh are fresh dual geopolitical catalysts. Multi-week W42-W48 defense thesi"
+    "mention_count": 28,
+    "last_mentioned": "2026-12-17",
+    "last_note": "Defense bill fails to advance in House — fresh negative catalyst ends the multi-week defense rally thesis"
   },
   "MARA": {
     "signal_history": [],
-    "mention_count": 18,
-    "last_mentioned": "2026-12-11",
-    "last_note": "Pure Bitcoin beta hammered as BTC breaks $50K on hawkish Fed; quantum encryption structural threat to crypto unresolved"
+    "mention_count": 19,
+    "last_mentioned": "2026-12-12",
+    "last_note": "Pure BTC beta crushed — hawkish Fed, BTC below $50K, quantum encryption structural threat unresolved"
   },
   "MCD": {
     "signal_history": [],
@@ -516,16 +536,6 @@
   },
   "META": {
     "signal_history": [
-      {
-        "date": "2026-11-12",
-        "action": "SELL",
-        "price": 628.77
-      },
-      {
-        "date": "2026-11-13",
-        "action": "SELL",
-        "price": 623.61
-      },
       {
         "date": "2026-11-14",
         "action": "WATCH",
@@ -565,11 +575,21 @@
         "date": "2026-12-11",
         "action": "BUY",
         "price": 649.34
+      },
+      {
+        "date": "2026-12-12",
+        "action": "BUY",
+        "price": 687.34
+      },
+      {
+        "date": "2026-12-17",
+        "action": "BUY",
+        "price": 677.91
       }
     ],
-    "mention_count": 16,
-    "last_mentioned": "2026-12-11",
-    "last_note": "Reaffirmed open BUY from $650.60 — now -0.2%, outperforming SPY (-2.93%) and MSFT (-3.56%) dramatically. Confirmed multi-week pattern: META is the low-capex AI safe-haven on every broad red Nasdaq day"
+    "mention_count": 18,
+    "last_mentioned": "2026-12-17",
+    "last_note": "Open BUY from $650.60 now +4.2% — reaffirmed x4+. JP Morgan names META top 3 internet pick for 2027 alongside GOOGL and AMZN (Finnhub/Yahoo, multi-source). Consistent safe-haven pattern: outperforms o"
   },
   "MSFT": {
     "signal_history": [
@@ -602,39 +622,24 @@
         "date": "2026-12-10",
         "action": "SELL",
         "price": 457.89
+      },
+      {
+        "date": "2026-12-15",
+        "action": "BUY",
+        "price": 429.88
+      },
+      {
+        "date": "2026-12-18",
+        "action": "BUY",
+        "price": 439.2
       }
     ],
-    "mention_count": 8,
-    "last_mentioned": "2026-12-10",
-    "last_note": "Open BUY from $476.88 is now -4.0% and deteriorating with no visible catalyst. Fed hiking two more times in 2027 directly pressures Azure cloud multiples. Closing the failed BUY and flipping to SELL: "
+    "mention_count": 10,
+    "last_mentioned": "2026-12-18",
+    "last_note": "Open BUY from $429.88 now +2.2% — reaffirmed. OpenAI $750B compute contracts flow through Azure; Goldman Sachs ROIC focus favors MSFT cloud discipline in 2027. Broad tech rebound provides technical ta"
   },
   "MSTR": {
     "signal_history": [
-      {
-        "date": "2026-10-17",
-        "action": "SELL",
-        "price": 136.83
-      },
-      {
-        "date": "2026-10-20",
-        "action": "SELL",
-        "price": 136.02
-      },
-      {
-        "date": "2026-10-21",
-        "action": "SELL",
-        "price": 142.72
-      },
-      {
-        "date": "2026-10-22",
-        "action": "SELL",
-        "price": 153.48
-      },
-      {
-        "date": "2026-12-04",
-        "action": "SELL",
-        "price": 70.96
-      },
       {
         "date": "2026-12-05",
         "action": "SELL",
@@ -659,11 +664,36 @@
         "date": "2026-12-11",
         "action": "SELL",
         "price": 64.33
+      },
+      {
+        "date": "2026-12-12",
+        "action": "SELL",
+        "price": 60.16
+      },
+      {
+        "date": "2026-12-15",
+        "action": "SELL",
+        "price": 57.31
+      },
+      {
+        "date": "2026-12-16",
+        "action": "SELL",
+        "price": 56.76
+      },
+      {
+        "date": "2026-12-17",
+        "action": "SELL",
+        "price": 53.63
+      },
+      {
+        "date": "2026-12-18",
+        "action": "SELL",
+        "price": 58.8
       }
     ],
-    "mention_count": 26,
-    "last_mentioned": "2026-12-11",
-    "last_note": "Open SELL from $70.10 now +8.2% profit. BTC below $50K on hawkish Fed 3.7% CPI (Yahoo Finance). MSTR down 58% YTD, trading below NAV. Quantum encryption structural threat unresolved per Cloudflare CEO"
+    "mention_count": 31,
+    "last_mentioned": "2026-12-18",
+    "last_note": "Open SELL from $70.10 — still +16% in profit despite today's -2.6% headwind on the position. Macro thesis unchanged: 3.7% CPI, 2 more 2027 hikes, BTC structurally capped. Three prior SELL wins on this"
   },
   "MU": {
     "signal_history": [
@@ -701,11 +731,21 @@
         "date": "2026-12-10",
         "action": "BUY",
         "price": 739.08
+      },
+      {
+        "date": "2026-12-12",
+        "action": "BUY",
+        "price": 756.75
+      },
+      {
+        "date": "2026-12-17",
+        "action": "BUY",
+        "price": 801.79
       }
     ],
-    "mention_count": 15,
-    "last_mentioned": "2026-12-10",
-    "last_note": "Blowout earnings cleared all 8 Navellier growth metrics — multi-source confirmation (Finnhub/Yahoo + research notes). Zacks highlights MU alongside NVDA and Alphabet as top earnings trend. Asia sympat"
+    "mention_count": 17,
+    "last_mentioned": "2026-12-17",
+    "last_note": "Open BUY from $739.08 now +8.5%. Apple $8.5B deal confirmed by multiple sources (Finnhub/Yahoo x2). TSMC $22B Texas build signals durable advanced memory demand. Blowout earnings, take-or-pay contract"
   },
   "NET": {
     "signal_history": [
@@ -748,11 +788,16 @@
         "date": "2026-12-04",
         "action": "BUY",
         "price": 373.65
+      },
+      {
+        "date": "2026-12-16",
+        "action": "BUY",
+        "price": 343.54
       }
     ],
-    "mention_count": 11,
-    "last_mentioned": "2026-12-10",
-    "last_note": "Hawkish Fed rate path crushes high-multiple cloud names; quantum-safe cybersecurity premium fades after last week's surge"
+    "mention_count": 14,
+    "last_mentioned": "2026-12-16",
+    "last_note": "Fresh contract win catalyst with existing client; Stifel 30% growth call adds fundamental backing. Move is news-driven not just momentum. No prior open signal — new entry on confirmed fundamental cata"
   },
   "NKE": {
     "signal_history": [],
@@ -774,16 +819,6 @@
   },
   "NVDA": {
     "signal_history": [
-      {
-        "date": "2026-11-27",
-        "action": "SELL",
-        "price": 149.3
-      },
-      {
-        "date": "2026-11-28",
-        "action": "SELL",
-        "price": 150.49
-      },
       {
         "date": "2026-12-01",
         "action": "SELL",
@@ -823,11 +858,21 @@
         "date": "2026-12-11",
         "action": "SELL",
         "price": 125.57
+      },
+      {
+        "date": "2026-12-12",
+        "action": "SELL",
+        "price": 127.53
+      },
+      {
+        "date": "2026-12-16",
+        "action": "WATCH",
+        "price": null
       }
     ],
-    "mention_count": 29,
-    "last_mentioned": "2026-12-11",
-    "last_note": "Open SELL from $130.87 now +4.0% profit and gaining. Multi-source confirms: data center delays, power grid fears (Finnhub/Yahoo), Megaspeed-China controversy, DOJ/SEC/Senate triple regulatory siege al"
+    "mention_count": 32,
+    "last_mentioned": "2026-12-18",
+    "last_note": "Anthropic confirmed large-scale chip purchases — multi-source AI demand validation; violent snapback from oversold governance-crisis lows"
   },
   "ORCL": {
     "signal_history": [
@@ -840,11 +885,21 @@
         "date": "2026-11-03",
         "action": "SELL",
         "price": 119.22
+      },
+      {
+        "date": "2026-12-15",
+        "action": "BUY",
+        "price": 107.8
+      },
+      {
+        "date": "2026-12-16",
+        "action": "BUY",
+        "price": 108.32
       }
     ],
-    "mention_count": 7,
-    "last_mentioned": "2026-12-05",
-    "last_note": "AI demand fears from OpenAI revenue miss hit cloud/database infrastructure hard; stock near 52-week low"
+    "mention_count": 9,
+    "last_mentioned": "2026-12-16",
+    "last_note": "Open BUY from $107.80 — +0.5% but accelerating on earnings beat and Cloud Universal Credits launch. Reaffirmed by today's +9.9% move. Export rule risk on backlog is live; size carefully given 35% BUY "
   },
   "PLTR": {
     "signal_history": [
@@ -905,9 +960,9 @@
   },
   "QCOM": {
     "signal_history": [],
-    "mention_count": 3,
-    "last_mentioned": "2026-12-01",
-    "last_note": "Semiconductor rotation leaving laggards behind; no fresh catalyst vs peers surging on AI infra theme"
+    "mention_count": 4,
+    "last_mentioned": "2026-12-17",
+    "last_note": "China trade truce hope boosts mobile chip demand outlook; QCOM highly levered to China export volumes"
   },
   "RTX": {
     "signal_history": [
@@ -962,9 +1017,9 @@
         "price": 204.72
       }
     ],
-    "mention_count": 18,
-    "last_mentioned": "2026-12-11",
-    "last_note": "Reaffirmed open BUY from $205.62 — only -0.4%. Defensive rotation intensifies as Iran war resolution (US House vote) and Netanyahu ouster create new Middle East uncertainty (Reuters). Defense holds wh"
+    "mention_count": 19,
+    "last_mentioned": "2026-12-18",
+    "last_note": "Defense holding near flat — House defense bill failure thesis from yesterday still weighing; risk-on rotation away from defensives"
   },
   "SAP": {
     "signal_history": [],
@@ -991,15 +1046,15 @@
         "price": null
       }
     ],
-    "mention_count": 10,
-    "last_mentioned": "2026-12-11",
-    "last_note": "Open BUY from $298.28 now -6.3% — a painful open loss. No new positive catalyst today amid broad risk-off. Watching for stabilization; Mizuho top pick thesis still valid fundamentally but macro pressu"
+    "mention_count": 11,
+    "last_mentioned": "2026-12-18",
+    "last_note": "Underperforms broad tech rally sharply — weakest mega-cap tech name; prior SNOW BUY was a -6.8% loss, pattern holds"
   },
   "TSLA": {
     "signal_history": [],
-    "mention_count": 4,
-    "last_mentioned": "2026-12-10",
-    "last_note": "Continued pressure after SpaceX merger collapse; no fresh catalyst, momentum reversal accelerating"
+    "mention_count": 5,
+    "last_mentioned": "2026-12-15",
+    "last_note": "Broad risk-on sympathy bounce; no single major catalyst today, momentum-driven recovery"
   },
   "TSM": {
     "signal_history": [

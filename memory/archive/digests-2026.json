@@ -517,7 +517,7 @@
       "NVDA regulatory siege",
       "defense bid day 8"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-12-04T10:44:32+00:00",
@@ -530,7 +530,7 @@
       "defense/cyber rally",
       "risk-off rotation"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-12-05T02:58:58+00:00",
@@ -543,7 +543,7 @@
       "crypto selloff",
       "AI demand fears"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-12-08T07:13:12+00:00",
@@ -556,7 +556,7 @@
       "crypto stabilization",
       "SELL-side edge"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-12-09T05:59:22+00:00",
@@ -569,7 +569,7 @@
       "pre-Fed positioning",
       "sell discipline edge"
     ],
-    "compressed": false
+    "compressed": true
   },
   {
     "at": "2026-12-10T09:52:09+00:00",
@@ -594,6 +594,71 @@
       "crypto collapse",
       "SELL signal edge",
       "defense/low-capex longs"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-12T11:19:28+00:00",
+    "session": "🔔 MARKET OPEN",
+    "summary": "Friday saw a bifurcated rally with semis and AI infra surging — AVGO +8.7% on blowout +97% AI revenue and MU +6.6% on chip sympathy — while crypto-adjacent (MARA -8.7%, MSTR -6.5%) and energy cratered under hawkish Fed pressure (3.7% CPI, 2 more 2027 hikes signaled). The Nasdaq closed up ~1% but posted another weekly loss, with SELL signals continuing to dominate: NVDA SELL at +2.5% and MSTR SELL at +14.2% profit. BUY hit rate remains a weak 24% vs. 44% for SELLs, reinforcing a cautious, selective posture on new longs in high-multiple or macro-sensitive names.",
+    "themes": [
+      "AVGO AI infra re-rating",
+      "hawkish macro overhang",
+      "crypto-adjacent crash",
+      "SELL signal dominance",
+      "semis bifurcation"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-15T15:34:00+00:00",
+    "session": "🔔 MARKET OPEN",
+    "summary": "Today's tape was bifurcated, with ORCL (+9.3%) and NET (+7.7%) surging on a revenue beat/Cloud Universal Credits launch and an $8.6B 7-year AI infrastructure deal respectively, while semis, crypto-adjacent names, and energy drifted lower under hawkish Fed pressure (3.7% CPI, 2 more 2027 hikes signaled). AVGO's open BUY from $322.66 hit +9.3% and remains the cycle's cleanest AI infra long, while MSTR's open SELL from $70.10 extended to +18.2% profit as BTC weakened below $50K. SELL discipline continues to outperform BUYs (60% vs. 35% hit rate), favoring selectivity on new longs and multi-source confirmation before entry.",
+    "themes": [
+      "AI infra mega-deals",
+      "hawkish macro pressure",
+      "cloud earnings catalyst",
+      "crypto selloff",
+      "SELL discipline outperformance"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-16T09:34:29+00:00",
+    "session": "🔔 MARKET OPEN",
+    "summary": "Markets posted a broad risk-off rout with the S&P 500 hitting its lowest close since April and the Dow tumbling ~800 points, erasing all 2026 gains, as semis, crypto-adjacent, defense, and energy all sold off under hawkish Fed pressure (3.7% CPI, 2 more 2027 hikes signaled). AI/cloud infra was the lone bright spot, with NET surging 10%+ on a large contract win and ORCL jumping ~10% on an earnings beat and Cloud Universal Credits launch, while AVGO showed relative strength. SELL discipline remains the cycle's only proven edge (60% hit rate vs. 35% BUY), with MSTR (+18.9%) and COIN SELLs both deeply in profit, and NVDA facing an escalating governance crisis with the NY AG now probing board oversight on top of the existing DOJ/SEC/Senate triple siege.",
+    "themes": [
+      "broad risk-off rout",
+      "AI/cloud infra outperformance",
+      "hawkish Fed macro",
+      "crypto-adjacent weakness",
+      "defense rally reversal"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-17T01:52:09+00:00",
+    "session": "🌅 PRE-MARKET",
+    "summary": "US-China chip export truce hopes sparked a sharp semiconductor rebound, with AMD (+9.3%), MU (+7.9%), and QCOM (+7.7%) leading the tape, amplified by confirmed catalysts including Micron's $8.5B Apple deal and TSMC's $22.6B Texas expansion. Crypto-adjacent names (MSTR -5.5%, COIN -4.1%) continued to crater under hawkish macro pressure (3.7% CPI, 2 more hikes signaled), while the multi-week defense rally thesis was invalidated by a House defense bill failure (LMT -1.7%). SELL discipline maintains a 60% hit rate vs. 40% for BUYs, with MSTR and COIN shorts compounding gains.",
+    "themes": [
+      "semi rebound",
+      "US-China trade truce",
+      "crypto selloff",
+      "defense rally collapse",
+      "hawkish macro"
+    ],
+    "compressed": false
+  },
+  {
+    "at": "2026-12-18T00:52:50+00:00",
+    "session": "🌅 PRE-MARKET",
+    "summary": "A violent broad-market snapback drove the Nasdaq +4% and Dow +1,000 pts, led by semis and AI chips after Anthropic confirmed large-scale Nvidia chip purchases, sending NVDA +11.75% and AMD +11.60% while AVGO's open BUY position extended to +20.6%. Iran's tanker attacks in the Strait of Hormuz pushed oil +4%, and crypto-adjacent names (MSTR, COIN) bounced on risk-on sentiment, though both remain structural SELLs under a hawkish macro backdrop (3.7% CPI, 2 more projected hikes). Defensives like JNJ and RTX lagged as capital rotated aggressively into risk assets; open SELL positions on MSTR and COIN are slightly offside on the pop but the thesis remains intact.",
+    "themes": [
+      "AI demand confirmation",
+      "semi snapback",
+      "hawkish macro SELL discipline",
+      "Hormuz supply shock",
+      "risk-on rotation"
     ],
     "compressed": false
   }
